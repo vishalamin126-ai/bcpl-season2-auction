@@ -1165,10 +1165,10 @@
                 </div>
               </div>
               <div class="flex items-center gap-2 mt-3 no-print">
-                <button onclick="triggerSinglePlayerUpload('${p.num}')" class="px-3 py-1 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-black cursor-pointer">
+                <button onclick="triggerSinglePlayerUpload('${p.num}')" class="px-3 py-1 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-black cursor-pointer" disabled>
                   ${photo ? "Replace Photo" : "+ Upload Photo"}
                 </button>
-                ${photo ? `<button onclick="clearPlayerPhoto('${p.num}')" class="px-3 py-1 rounded-lg bg-red-600/80 hover:bg-red-500 text-white text-xs font-bold cursor-pointer">Remove</button>` : ""}
+                ${photo ? `<button onclick="clearPlayerPhoto('${p.num}')" class="px-3 py-1 rounded-lg bg-red-600/80 hover:bg-red-500 text-white text-xs font-bold cursor-pointer" disabled>Remove</button>` : ""}
               </div>
             </div>
 
