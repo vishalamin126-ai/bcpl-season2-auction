@@ -779,7 +779,7 @@
           <span>Auto-Match Photos by Filename</span>
         </button>
 
-        <button onclick="exportDeckHTML()" class="px-2.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs shadow transition cursor-pointer" title="Download standalone HTML snapshot with all photos &amp; data embedded">
+        <button onclick="exportDeckHTML()" class="px-2.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs shadow transition cursor-pointer" title="Download standalone HTML snapshot with all photos &amp; data embedded" style="display: none;">
           Save Deck HTML
         </button>
 
@@ -787,7 +787,7 @@
           Print / PDF
         </button>
 
-        <button onclick="openResetModal()" class="px-2.5 py-1.5 rounded-lg bg-[#dc2626] hover:bg-red-500 text-white font-bold text-xs shadow transition cursor-pointer" title="Reset all saved photos, bids, and owner details" disabled>
+        <button onclick="openResetModal()" class="px-2.5 py-1.5 rounded-lg bg-[#dc2626] hover:bg-red-500 text-white font-bold text-xs shadow transition cursor-pointer" title="Reset all saved photos, bids, and owner details" style="display: none;" disabled >
           Reset Data
         </button>
       </div>
@@ -826,10 +826,10 @@
                 </div>
               </div>
               <div class="flex items-center gap-2 mt-3 no-print">
-                <button onclick="triggerSinglePlayerUpload('01')" class="px-3 py-1 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-black cursor-pointer" disabled >
+                <button onclick="triggerSinglePlayerUpload('01')" class="px-3 py-1 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-black cursor-pointer" style="display: none;" >
                   Replace Photo
                 </button>
-                <button onclick="clearPlayerPhoto('01')" class="px-3 py-1 rounded-lg bg-red-600/80 hover:bg-red-500 text-white text-xs font-bold cursor-pointer" disabled >Remove</button>
+                <button onclick="clearPlayerPhoto('01')" class="px-3 py-1 rounded-lg bg-red-600/80 hover:bg-red-500 text-white text-xs font-bold cursor-pointer" style="display: none;" >Remove</button>
               </div>
             </div>
 
